@@ -1,0 +1,19 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/raimondo/Downloads/LightingBase/LightingBase 5.6/Content/Levels/Main.umap",
+				"C:/Users/raimondo/Downloads/LightingBase/LightingBase 5.6/Content/Seaside_Town/Maps/Demonstration.umap",
+				"C:/Users/raimondo/Downloads/LightingBase/LightingBase 5.6/Content/Levels/Main_Lighting_Realtime.umap",
+				"C:/Users/raimondo/Downloads/LightingBase/LightingBase 5.6/Content/Materials/M_Emissive.uasset",
+				"C:/Users/raimondo/Downloads/LightingBase/LightingBase 5.6/Content/Levels/Main_Lighting_Baked.umap",
+				"C:/Unreal/UE_5.6/Engine/Content/BasicShapes/Cube.uasset",
+				"C:/Users/raimondo/Downloads/LightingBase/LightingBase 5.6/Content/Levels/Main_Lighting_Baked_BuiltData.uasset",
+				"C:/Users/raimondo/Downloads/LightingBase/LightingBase 5.6/Content/Seaside_Town/Maps/Demonstration_BuiltData.uasset"
+			]
+		}
+	]
+}
